@@ -75,7 +75,7 @@ return {
             end
 			--keymap(bufnr, "n", "GD", "<cmd>lua vim.lsp.buf.declaration()<CR>", opts)
 			--keymap(bufnr, "n", "Gd", "<cmd>lua vim.lsp.buf.definition()<CR>", opts)
-			keymap(bufnr, "n", "K", "<cmd>lua vim.lsp.buf.hover()<CR>", opts)
+			-- keymap(bufnr, "n", "K", "<cmd>lua vim.lsp.buf.hover()<CR>", opts)
 			--keymap(bufnr, "n", "GI", "<cmd>lua vim.lsp.buf.implementation()<CR>", opts)
 			--keymap(bufnr, "n", "Gr", "<cmd>lua vim.lsp.buf.references()<CR>", opts)
 			keymap(bufnr, "n", "gl", "<cmd>lua vim.diagnostic.open_float()<CR>", opts)
